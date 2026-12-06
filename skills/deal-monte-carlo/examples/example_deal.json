@@ -1,0 +1,13 @@
+{
+ "price": 6850000, "loan": 4452500, "amort_years": 30, "rent": 872400, "base_noi": 486055, "base_vacancy": 0.05, "hold_years": 5,
+ "runs": 10000, "seed": 42, "dscr_required": 1.25, "sale_costs": 0.02,
+ "ranges": {
+  "rate": [0.0575, 0.0625, 0.075],
+  "vacancy": [0.03, 0.06, 0.12],
+  "expense_ratio": [0.40, 0.4429, 0.52],
+  "rent_growth": [0.0, 0.025, 0.04],
+  "expense_growth": [0.02, 0.03, 0.05],
+  "exit_cap": [0.060, 0.071, 0.085]
+ },
+ "cause_thresholds": {"rate": 0.0675, "vacancy": 0.08, "expense_ratio": 0.48}
+}

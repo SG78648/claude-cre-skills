@@ -1,0 +1,596 @@
+{
+ "property": {
+  "name": "Sample Court Apartments (fictional)",
+  "units": 48,
+  "year_built": 1998,
+  "price": 6850000,
+  "stated_cap_rate": 0.075,
+  "stated_noi": 512700,
+  "sqft_total": 45160
+ },
+ "unit_mix": [
+  {
+   "type": "1BR/1BA",
+   "units": 24,
+   "avg_rent": 1225,
+   "sqft": 750,
+   "occupied": 22
+  },
+  {
+   "type": "2BR/2BA",
+   "units": 20,
+   "avg_rent": 1495,
+   "sqft": 1010,
+   "occupied": 18
+  },
+  {
+   "type": "3BR/2BA",
+   "units": 4,
+   "avg_rent": 1795,
+   "sqft": 1240,
+   "occupied": 4
+  }
+ ],
+ "rent_roll": [
+  {
+   "unit": "101",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1250,
+   "lease_end": "2027-08",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "102",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1250,
+   "lease_end": "2027-02",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "103",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "104",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1250,
+   "lease_end": "2027-11",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "105",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "106",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1250,
+   "lease_end": "MTM",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "107",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "108",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-10",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "109",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1250,
+   "lease_end": "2027-02",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "110",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-10",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "111",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-04",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "112",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-06",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "113",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "114",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-10",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "115",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-02",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "116",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-02",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "117",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-04",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "118",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-11",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "119",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-03",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "120",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-05",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "121",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1200,
+   "lease_end": "2027-02",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "122",
+   "type": "1BR/1BA",
+   "status": "occupied",
+   "rent": 1225,
+   "lease_end": "2027-01",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "123",
+   "type": "1BR/1BA",
+   "status": "vacant",
+   "rent": 0,
+   "lease_end": null,
+   "concession_monthly": 0
+  },
+  {
+   "unit": "124",
+   "type": "1BR/1BA",
+   "status": "vacant",
+   "rent": 0,
+   "lease_end": null,
+   "concession_monthly": 0
+  },
+  {
+   "unit": "125",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2027-07",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "126",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "MTM",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "127",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "2027-04",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "128",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "2027-06",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "129",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2027-09",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "130",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2026-12",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "131",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "MTM",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "132",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1445,
+   "lease_end": "2027-06",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "133",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2027-05",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "134",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "135",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "136",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1445,
+   "lease_end": "2026-12",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "137",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1445,
+   "lease_end": "2027-01",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "138",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "2027-09",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "139",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "2027-05",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "140",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "MTM",
+   "concession_monthly": 200
+  },
+  {
+   "unit": "141",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1395,
+   "lease_end": "MTM",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "142",
+   "type": "2BR/2BA",
+   "status": "occupied",
+   "rent": 1420,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "143",
+   "type": "2BR/2BA",
+   "status": "vacant",
+   "rent": 0,
+   "lease_end": null,
+   "concession_monthly": 0
+  },
+  {
+   "unit": "144",
+   "type": "2BR/2BA",
+   "status": "vacant",
+   "rent": 0,
+   "lease_end": null,
+   "concession_monthly": 0
+  },
+  {
+   "unit": "145",
+   "type": "3BR/2BA",
+   "status": "occupied",
+   "rent": 1820,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "146",
+   "type": "3BR/2BA",
+   "status": "occupied",
+   "rent": 1795,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "147",
+   "type": "3BR/2BA",
+   "status": "occupied",
+   "rent": 1770,
+   "lease_end": "2027-06",
+   "concession_monthly": 0
+  },
+  {
+   "unit": "148",
+   "type": "3BR/2BA",
+   "status": "occupied",
+   "rent": 1770,
+   "lease_end": "2027-02",
+   "concession_monthly": 200
+  }
+ ],
+ "t12": {
+  "months": [
+   {
+    "month": "2025-12",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-01",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-02",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-03",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 54895
+   },
+   {
+    "month": "2026-04",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 60920
+   },
+   {
+    "month": "2026-05",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-06",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-07",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-08",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-09",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-10",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   },
+   {
+    "month": "2026-11",
+    "gpr": 66480,
+    "vacancy_loss": 1994,
+    "concessions": 400,
+    "bad_debt": 0,
+    "other_income": 3500,
+    "collected": 66945
+   }
+  ],
+  "expenses": {
+   "property_taxes": 99600,
+   "insurance": 46800,
+   "payroll": 62400,
+   "repairs_maintenance": 21000,
+   "utilities": 58000,
+   "management_fee": 0,
+   "reserves": 0,
+   "marketing": 0,
+   "admin": 6000,
+   "contract_services": 14000
+  },
+  "stated_noi": 512700,
+  "utility_recovery": 0
+ },
+ "pro_forma": {
+  "rent_growth": 0.06,
+  "vacancy": 0.02,
+  "expense_growth": 0.015,
+  "noi_year1": 594732
+ },
+ "market": {
+  "expense_ratio": [
+   0.42,
+   0.52
+  ],
+  "tax_rate_effective": 0.022,
+  "insurance_per_unit": [
+   1200,
+   1600
+  ],
+  "payroll_per_unit": [
+   1300,
+   1800
+  ],
+  "repairs_per_unit": [
+   500,
+   800
+  ],
+  "mgmt_fee_pct": [
+   0.04,
+   0.05
+  ],
+  "reserves_per_unit": 250,
+  "cap_rate": 0.071,
+  "rent_per_sf": [
+   1.4,
+   1.9
+  ],
+  "price_per_unit": [
+   100000,
+   160000
+  ],
+  "mtm_max": 0.15,
+  "other_income_max": 0.06,
+  "rent_growth_max": 0.04,
+  "expense_growth_min": 0.025,
+  "dscr_required": 1.25,
+  "debt_yield_min": 0.08
+ },
+ "loan": {
+  "amount": 4452500,
+  "rate": 0.0625,
+  "amort_years": 30
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "now_year": 2026,
+ "output": "ranked.csv",
+ "signals": {
+  "file": "data/signals.csv",
+  "parcel_id": "FolioNumber",
+  "due_year": "RecertificateYear",
+  "status": "CertificationStatus",
+  "open_value": "Pending",
+  "plan_status": "PlanStatus",
+  "owner_side_statuses": [
+   "Applicant Corrections",
+   "Prescreen Corrections",
+   "Applicant Upload",
+   "Inactive",
+   "Cancelled",
+   "Expired",
+   "Incomplete",
+   "Hold"
+  ],
+  "building_id": "BuildingNumber",
+  "status_date": "PlanStatusDate",
+  "drop_if_plan_status": [
+   "Final"
+  ]
+ },
+ "parcels": {
+  "file": "data/parcels.csv",
+  "parcel_id": "FOLIO",
+  "owner1": "TRUE_OWNER1",
+  "owner2": "TRUE_OWNER2",
+  "units": "UNIT_COUNT",
+  "address": "TRUE_SITE_ADDR",
+  "mail_state": "TRUE_MAILING_STATE",
+  "mail_city": "TRUE_MAILING_CITY",
+  "local_state": "FL",
+  "local_cities": [
+   "MIAMI",
+   "CORAL GABLES",
+   "HIALEAH"
+  ],
+  "portfolio_file": "data/portfolio.json"
+ },
+ "sales": {
+  "file": "data/sales.csv",
+  "parcel_id": "FOLIO",
+  "date": "DateOfSale",
+  "price": "SalePrice",
+  "date_format": "%m/%d/%Y"
+ },
+ "filters": {
+  "units_min": 5,
+  "units_max": 100,
+  "exclude_owner_regex": "\\b(COUNTY|CITY OF|HOUSING AUTH|STATE OF|UNITED STATES|U S A|CHURCH|MINISTR|IGLESIA|UNIVERSITY|SCHOOL|NEW HORIZONS|COMMUNITY MENTAL|HEALTH|AUTHORITY|FOUNDATION|ASSOCIATION|ASSN|HABITAT)\\b"
+ },
+ "weights": {
+  "overdue_per_year": 4,
+  "overdue_cap": 30,
+  "must_act": 20,
+  "must_act_else": 5,
+  "held_tiers": [
+   [
+    20,
+    25
+   ],
+   [
+    12,
+    18
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "no_sale_points": 15,
+  "small_owner": 10,
+  "mid_owner": 5,
+  "out_of_state": 10,
+  "other_city": 3,
+  "trust_estate": 5,
+  "recent_buyer": -20
+ }
+}

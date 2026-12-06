@@ -1,0 +1,122 @@
+{
+ "checks_run": 32,
+ "flags": [
+  {
+   "id": "detail_vs_summary",
+   "message": "average rents differ between summary and rent roll: 2BR/2BA: summary says $1,495, the rent roll averages $1,413",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "occupancy_vs_t12",
+   "message": "the rent roll shows 8.3% of units empty, the T-12 books 3.0% vacancy",
+   "noi_impact": -42552,
+   "severity": "high"
+  },
+  {
+   "id": "concessions_hidden",
+   "message": "rent roll concessions run $24,000 a year, the T-12 shows $4,800",
+   "noi_impact": -19200,
+   "severity": "review"
+  },
+  {
+   "id": "odd_months",
+   "message": "collections move more than 12% from the median in 2026-03",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "sqft_consistent",
+   "message": "unit mix square feet add to 43,160, the memo says 45,160",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "expense_ratio",
+   "message": "expenses are 38.0% of revenue; your market range starts at 42% (the line items below already carry these dollars)",
+   "noi_impact": 0,
+   "severity": "high"
+  },
+  {
+   "id": "property_tax",
+   "message": "taxes are $99,600; at the sale price and a 2.2% effective rate they would be $150,700",
+   "noi_impact": -51100,
+   "severity": "high"
+  },
+  {
+   "id": "insurance",
+   "message": "insurance $46,800 is under $57,600 (your per-unit floor)",
+   "noi_impact": -10800,
+   "severity": "review"
+  },
+  {
+   "id": "repairs",
+   "message": "repairs and maintenance $21,000 is under $24,000",
+   "noi_impact": -3000,
+   "severity": "review"
+  },
+  {
+   "id": "management_fee",
+   "message": "management fee $0; a third-party manager at 4% costs $32,441",
+   "noi_impact": -32441,
+   "severity": "high"
+  },
+  {
+   "id": "reserves",
+   "message": "replacement reserves $0; a lender will underwrite $12,000",
+   "noi_impact": -12000,
+   "severity": "review"
+  },
+  {
+   "id": "missing_lines",
+   "message": "no cost booked for: marketing",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "noi_adds_up",
+   "message": "the T-12 lines give NOI $503,232, the memo says $512,700",
+   "noi_impact": -9468,
+   "severity": "high"
+  },
+  {
+   "id": "pro_forma_growth",
+   "message": "year-1 pro forma NOI is 16% above the stated NOI",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "pro_forma_rent",
+   "message": "pro forma assumes 6% yearly rent growth",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "pro_forma_vacancy",
+   "message": "pro forma vacancy 2.0% is below the T-12's 3.0%",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "pro_forma_expenses",
+   "message": "pro forma expenses grow 1.5% a year, below your 2.5% floor",
+   "noi_impact": 0,
+   "severity": "review"
+  },
+  {
+   "id": "dscr_flips",
+   "message": "coverage is 1.56 on the stated NOI and 1.01 on the normalised NOI; the lender needs 1.25",
+   "noi_impact": 0,
+   "severity": "high"
+  },
+  {
+   "id": "debt_yield_flips",
+   "message": "debt yield falls from 11.5% to 7.5%",
+   "noi_impact": 0,
+   "severity": "review"
+  }
+ ],
+ "stated_noi": 512700,
+ "normalised_noi": 332139,
+ "value_effect": -2543112.6760563385
+}
