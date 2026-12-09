@@ -1,0 +1,5 @@
+rank,score,parcel_id,address,units,owner,contact_name,mail_address,mail_state,due_year,plan_status,last_sale_year,overdue,owner_must_act,long_hold,small_owner,lives_away,trust_estate,recent_buyer
+1,89,0101-042-4180,418 Sample Street,24,SAMPLE HOLDINGS LLC,J. Sample,"SAMPLE HOLDINGS LLC, Attn: J. Sample, 100 Example Ave Suite 4, Austin TX 78701",TX,2019,Applicant Corrections,2004,28,20,25,10,10,0,0
+2,74,0101-043-4217,22 Example Court,14,DOE FAMILY TR,,"DOE FAMILY TR, 9 Placeholder Rd, Miami FL 33101",FL,2021,Pending,1998,20,0,25,10,0,5,0
+3,61,0101-044-4254,71 Demo Avenue,12,OAKS DEMO LLC,,"OAKS DEMO LLC, PO Box 1182, Denver CO 80201",CO,2022,Pending,2011,16,0,15,10,10,0,0
+4,48,0101-045-4291,9 Fiction Lane,9,PLACEHOLDER PROPERTIES INC,R. Placeholder,"PLACEHOLDER PROPERTIES INC, 3 Sample Plaza, Miami FL 33130",FL,2024,Pending,2003,8,0,25,10,0,0,0

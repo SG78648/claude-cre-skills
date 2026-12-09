@@ -14,13 +14,13 @@ Follow `examples/sample_om.json`: property facts, unit mix, rent roll rows, mont
 ### Step 3: set the market block with the user
 Expense ratio range, effective tax rate on the sale price, insurance, payroll and repairs per unit, management fee, reserves, cap rate, required coverage. These are the user's assumptions; ask for them, don't invent them.
 ### Step 4: run `scripts/check_om.py om.json`
-It runs 32 cross-checks (rent roll against itself, expenses against the market, the memo against its own arithmetic, and the effect on the loan and the price).
+It runs 32 cross-checks and writes `om_flags.json` and `broker_questions.md`. The checks cover (rent roll against itself, expenses against the market, the memo against its own arithmetic, and the effect on the loan and the price).
 ### Step 5: sort the flags by dollars
 High severity first, then by NOI effect. Report the stated NOI, the normalised NOI and the effect on value at the user's cap rate.
 ### Step 6: check the worst three yourself
 Open the pages they come from and confirm the numbers were extracted correctly before reporting them.
 ### Step 7: turn flags into questions
-For each flag write one question to put to the broker, in plain words, with the document you want to see.
+The script writes `broker_questions.md`: one plain question per flag (high severity first) and the list of documents that settle them. Edit it to the deal, keep it polite, and give it to the user as an email ready to send.
 ### Step 8: say what is not covered
 Physical condition, legal and environmental issues, and anything not in the documents.
 

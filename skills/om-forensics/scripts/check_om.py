@@ -313,6 +313,57 @@ def run(om):
     return flags
 
 
+# ------------------------------------------------------------ one plain question per flag, with the document that settles it
+QUESTIONS = {
+    'units_add_up': ("The unit mix and the unit count don't match. Which is right?", 'a current rent roll'),
+    'detail_count': ("The rent roll lists a different number of units than the memo. Can you confirm the count?", 'a current rent roll'),
+    'detail_vs_summary': ("The average rents in the summary are higher than the rent roll's. Which rents are in place today?", 'a current rent roll with lease dates'),
+    'occupancy_vs_t12': ("The rent roll shows more empty units than the T-12's vacancy. What is occupancy today, and why are units empty?", 'a current rent roll and the last 3 months of collections'),
+    'gpr_vs_unit_mix': ("Gross potential rent doesn't match the unit mix. How is it calculated?", 'the T-12 rent lines'),
+    'collected_vs_billed': ("Collections run below billed rent. How much is delinquent, and how old is it?", 'an aged delinquency report'),
+    'concessions_hidden': ("The rent roll carries more concessions than the T-12. Which units have them, and until when?", 'a concession schedule'),
+    'lease_cliff': ("Many leases end in the same month. What is the renewal plan?", 'a lease expiration schedule'),
+    'month_to_month': ("A large share of units are month-to-month. Is that by choice?", 'a current rent roll'),
+    'odd_months': ("Collections jump in some months. What happened in those months?", 'monthly bank deposits for those months'),
+    'twelve_months': ("The T-12 doesn't have twelve months. Can you send the full year?", 'a full trailing-12 statement'),
+    'other_income': ("Other income is a large share of revenue. What is in it, and is it recurring?", 'an other-income breakdown'),
+    'sqft_consistent': ("The square footage doesn't add up. Which figure is right?", 'unit floor plans or the appraisal'),
+    'rent_per_sf': ("Rent per square foot sits outside the market range. How do these rents compare to nearby buildings?", 'a rent survey'),
+    'expense_ratio': ("Expenses look low for a building this age. Are any costs paid outside the property's books?", 'the general ledger'),
+    'property_tax': ("Taxes are based on the old assessment. Has the county been asked what it will be after the sale?", 'the latest tax bill and assessment notice'),
+    'insurance': ("Insurance is below today's quotes. When does the policy renew, and at what premium?", 'the current policy declarations page'),
+    'payroll': ("Payroll looks low. Who does the on-site work, and are they paid by the property?", 'payroll records'),
+    'repairs': ("Repairs look low. Has maintenance been deferred?", 'two years of repair invoices'),
+    'management_fee': ("No management fee is booked. Does the owner manage it?", 'the management agreement, if any'),
+    'reserves': ("No reserves are booked. What capital work was done in the last three years?", 'a capital expenditure history'),
+    'utilities': ("Utility recovery is larger than the utility cost. How is billback calculated?", 'utility bills and the billback ledger'),
+    'missing_lines': ("Some normal costs have no line. Where are they paid?", 'the general ledger'),
+    'noi_adds_up': ("The T-12 lines don't add up to the stated NOI. What explains the difference?", 'the T-12 in Excel'),
+    'cap_rate_adds_up': ("The cap rate doesn't match price and NOI. Which NOI is it based on?", "the broker's cap rate math"),
+    'price_per_unit': ("The price per unit is outside comparable sales. Which sales support it?", 'the sales comparables'),
+    'pro_forma_growth': ("The pro forma NOI is well above actuals. What has to happen to get there?", 'the pro forma assumptions'),
+    'pro_forma_rent': ("The pro forma rent growth is high. Which nearby rents support it?", 'a rent survey'),
+    'pro_forma_vacancy': ("Pro forma vacancy is below actual vacancy. Why would it improve?", 'occupancy history'),
+    'pro_forma_expenses': ("Pro forma expense growth is low. Why would costs rise that slowly?", 'the pro forma assumptions'),
+    'dscr_flips': ("On normalised numbers the loan no longer covers. Has a lender quoted this deal?", 'any lender term sheet'),
+    'debt_yield_flips': ("On normalised numbers the debt yield is below most lenders' floor. Has a lender quoted this deal?", 'any lender term sheet'),
+}
+
+
+def broker_email(om, flags):
+    order = sorted(flags, key=lambda f: (f['severity'] != 'high', f['noi_impact']))
+    lines = [f"Subject: {om['property'].get('name', 'the property')}: questions before we underwrite", '',
+             'Hi, thank you for the package. Before we underwrite, could you help with these?', '']
+    docs = []
+    for i, f in enumerate(order, 1):
+        q, doc = QUESTIONS.get(f['id'], (f['message'], 'the source document'))
+        lines.append(f"{i}. {q}")
+        if doc not in docs:
+            docs.append(doc)
+    lines += ['', 'Documents that would answer most of these:'] + [f"- {d}" for d in docs] + ['', 'Thank you,']
+    return '\n'.join(lines)
+
+
 if __name__ == '__main__':
     om = json.load(open(sys.argv[1], encoding='utf-8'))
     flags = run(om)
@@ -324,4 +375,6 @@ if __name__ == '__main__':
         print(f"[{f['severity'].upper():6}] {f['id']:18} {f['message']}" + (f"\n         NOI {f['noi_impact']:+,.0f} a year = value {v:+,.0f} at a {cap:.1%} cap" if f['noi_impact'] else ''))
     tot = sum(f['noi_impact'] for f in flags)
     print(f"\nstated NOI ${stated:,.0f} -> normalised ${stated + tot:,.0f} ({tot:+,.0f}); value at a {cap:.1%} cap moves {tot / cap:+,.0f}")
+    open('broker_questions.md', 'w', encoding='utf-8').write(broker_email(om, flags) + '\n')
+    print('broker_questions.md written: one question per flag, high severity first')
     json.dump(dict(checks_run=n_checks, flags=flags, stated_noi=stated, normalised_noi=stated + tot, value_effect=tot / cap), open('om_flags.json', 'w'), indent=1)

@@ -1,0 +1,26 @@
+{
+ "name": "Example listing, 24 units (made up)",
+ "price": 2950000,
+ "units": 24,
+ "year_built": 1974,
+ "avg_rent": 1150,
+ "occupancy": 0.96,
+ "other_income": 9600,
+ "seller_expenses": 108000,
+ "taxes_current": 31200,
+ "asking_cap_rate": 0.068,
+ "cash_available": 1100000,
+ "loan": {"rate": 0.0675, "amort_years": 30, "ltv": 0.75, "dscr_min": 1.25},
+ "market": {
+  "expense_ratio_min": 0.45,
+  "tax_rate_effective": 0.019,
+  "tax_reassess_on_sale": true,
+  "reserves_per_unit": 250,
+  "occupancy_max": 0.95,
+  "cap_rate": 0.07,
+  "coc_min": 0.06,
+  "price_per_unit": [90000, 140000],
+  "closing_costs": 0.03,
+  "capex_per_unit": 3000
+ }
+}
